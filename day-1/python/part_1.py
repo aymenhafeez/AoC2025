@@ -1,4 +1,9 @@
-with open("input.txt") as f:
+from pathlib import Path
+
+DATADIR = Path("/home/aymen/Documents/projects/AoC2025/day-1/data/")
+INPUT = DATADIR / "input.txt"
+
+with open(INPUT) as f:
     lines = f.readlines()
 
 lines = [line.strip() for line in lines]
@@ -17,6 +22,5 @@ for line in lines:
 
     if starting_pos == 0:
         zeros += 1
-
 
 print(zeros)
