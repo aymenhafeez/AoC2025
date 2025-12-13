@@ -1,9 +1,4 @@
 local function read_lines(file)
-	local f = io.open(file, "r")
-	if f then
-		f:close()
-	end
-
 	local lines = {}
 	for line in io.lines(file) do
 		table.insert(lines, line)
